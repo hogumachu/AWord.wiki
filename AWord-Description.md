@@ -109,7 +109,7 @@ Modal, Dismiss 는 ViewController 를 받아서 사용해야 했습니다.
 
 이런 화면 전환에 대해 더 개선해야할 것 같습니다.
 
-1. **Protocol**
+2. **Protocol**
 
 CoreData 를 사용하기 전에 단어에 대해 CRUD 하는 것을 메모리로 진행했습니다.
 
@@ -117,7 +117,7 @@ CoreData 를 사용하기 전에 단어에 대해 CRUD 하는 것을 메모리�
 
 그러나 프로토콜 을 한 번에 잘 설정하였으면 좋았을텐데 CoreData 로 적용하면서 (+ 새로운 기능을 추가하면서) 프로토콜을 자주 변경해야한 점이 아쉬웠습니다.
 
-1. **CoreData**
+3. **CoreData**
 
 CoreData 는 처음 사용하는 거라 많이 헷갈렸습니다.
 
